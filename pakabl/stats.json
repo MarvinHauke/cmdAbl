@@ -1,0 +1,105 @@
+{
+  "updated": "2026-12-05",
+  "stats": {
+    "alex-walsh.device-manager": {
+      "stars": 14,
+      "downloads": 726
+    },
+    "ben-casey.bbencut": {
+      "stars": 93,
+      "downloads": 4327
+    },
+    "ben.key-detector": {
+      "stars": 13,
+      "downloads": 778
+    },
+    "danny-wincott.clip-tool": {
+      "stars": 12,
+      "downloads": 331
+    },
+    "e-t-carter.breakdowns": {
+      "stars": 8,
+      "downloads": 111
+    },
+    "e-t-carter.midnight-tools": {
+      "stars": 17,
+      "downloads": 882
+    },
+    "federico-pepe.arrangement-helper": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.basic-pitch": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.bird-game": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.chord-progression-helper": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.chord-voicing-helper": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.chromaflux": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.duplicate-track": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.freesound-sampler": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.session-to-arrangement-bridge": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.snake": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.track-creator": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico-pepe.transpose-clips": {
+      "stars": 170,
+      "downloads": null
+    },
+    "federico.doom": {
+      "stars": 170,
+      "downloads": null
+    },
+    "madison-rickert.abletab": {
+      "stars": 20,
+      "downloads": 335
+    },
+    "madison-rickert.ablevsep": {
+      "stars": 65,
+      "downloads": 1091
+    },
+    "madison-rickert.sheet-music": {
+      "stars": 47,
+      "downloads": 645
+    },
+    "marvinhauke.cmdabl": {
+      "stars": 4,
+      "downloads": 115
+    },
+    "nachtgeistw.drum-rack-separation": {
+      "stars": 3,
+      "downloads": 59
+    },
+    "swwallowws.session-notes": {
+      "stars": 5,
+      "downloads": 397
+    }
+  }
+}
