@@ -42,6 +42,12 @@
     "url": "https://raw.githubusercontent.com/federico-pepe/ableton-live-extensions/HEAD/download/Arrangement-Helper-0.0.8.ablx"
   },
   {
+    "id": "federico-pepe.audio-to-midi",
+    "name": "Audio to MIDI",
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/federico-pepe/ableton-live-extensions/HEAD/download/Audio-to-MIDI-1.0.1.ablx"
+  },
+  {
     "id": "federico-pepe.basic-pitch",
     "name": "Basic Pitch",
     "version": "1.0.3",
