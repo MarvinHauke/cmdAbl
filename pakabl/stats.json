@@ -1,0 +1,109 @@
+{
+  "updated": "2026-12-19",
+  "stats": {
+    "alex-walsh.device-manager": {
+      "stars": 14,
+      "downloads": 756
+    },
+    "ben-casey.bbencut": {
+      "stars": 94,
+      "downloads": 4481
+    },
+    "ben.key-detector": {
+      "stars": 13,
+      "downloads": 822
+    },
+    "danny-wincott.clip-tool": {
+      "stars": 12,
+      "downloads": 357
+    },
+    "e-t-carter.breakdowns": {
+      "stars": 8,
+      "downloads": 136
+    },
+    "e-t-carter.midnight-tools": {
+      "stars": 16,
+      "downloads": 916
+    },
+    "federico-pepe.arrangement-helper": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.audio-to-midi": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.basic-pitch": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.bird-game": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.chord-progression-helper": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.chord-voicing-helper": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.chromaflux": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.duplicate-track": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.freesound-sampler": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.session-to-arrangement-bridge": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.snake": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.track-creator": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico-pepe.transpose-clips": {
+      "stars": 171,
+      "downloads": null
+    },
+    "federico.doom": {
+      "stars": 171,
+      "downloads": null
+    },
+    "madison-rickert.abletab": {
+      "stars": 20,
+      "downloads": 354
+    },
+    "madison-rickert.ablevsep": {
+      "stars": 65,
+      "downloads": 1149
+    },
+    "madison-rickert.sheet-music": {
+      "stars": 47,
+      "downloads": 699
+    },
+    "marvinhauke.cmdabl": {
+      "stars": 5,
+      "downloads": 134
+    },
+    "nachtgeistw.drum-rack-separation": {
+      "stars": 3,
+      "downloads": 74
+    },
+    "swwallowws.session-notes": {
+      "stars": 5,
+      "downloads": 435
+    }
+  }
+}
